@@ -1,0 +1,1 @@
+# newbielangako.sh
