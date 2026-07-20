@@ -30,7 +30,7 @@ RAND=$(openssl rand -hex 3)
 
 CLOUD_RUN_SERVICE_NAME="jonathan-$RAND"
 
-DOMAIN="genuine-cobbler-847cc1.netlify.app"
+DOMAIN="google.com"
 
 BUILD_DIR=$(mktemp -d)
 
